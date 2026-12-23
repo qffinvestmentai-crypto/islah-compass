@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123c36">
+<meta name="description" content="بوصلة الإصلاح: قوالب عربية جاهزة تساعد متجرك على تنظيم الشكاوى، وترتيب أولويات التشغيل، واختبار تغيير صغير خلال أسبوعين. منتج رقمي تستخدمه بنفسك، دون وعود بنتائج مضمونة.">
+<title>بوصلة الإصلاح | من شكاوى متجرك إلى أولويات واضحة</title>
+<style>
+:root{--ink:#172f2b;--muted:#52645e;--green:#123c36;--mint:#d9eee4;--paper:#faf9f5;--line:#dce3dc;--gold:#f1ce85;--white:#fff;--radius:22px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.85;font-size:16px}
+a{color:var(--green);text-underline-offset:5px}
+a:focus-visible,summary:focus-visible{outline:3px solid #bc8125;outline-offset:5px}
+.container{width:min(1120px,calc(100% - 36px));margin-inline:auto}
+header{border-bottom:1px solid var(--line)}
+.header-inner{min-height:88px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:700;font-size:18px}
+.brand-icon{width:40px;height:40px;display:grid;place-items:center;border-radius:12px;background:var(--green);color:var(--gold);font-size:24px}
+.header-note{color:var(--muted);font-size:12px}
+.hero{padding:52px 0 38px}
+.hero-grid{display:grid;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;color:var(--green);background:var(--mint);padding:6px 13px;border-radius:100px;font-size:12px;font-weight:700}
+h1,h2,h3,p{margin-top:0}
+h1{font-size:clamp(32px,6vw,57px);line-height:1.3;letter-spacing:-1px;margin:20px 0}
+h1 span{color:#2d7460}
+.lead{font-size:18px;color:var(--muted);max-width:640px}
+.purchase-note{margin-top:25px;padding:17px 20px;border-right:4px solid #2d7460;background:#edf3ed;border-radius:10px}
+.purchase-note strong{display:block;font-size:16px}
+.purchase-note small{display:block;color:var(--muted);margin-top:4px}
+.hero-card{background:var(--green);color:var(--white);padding:27px;border-radius:var(--radius);position:relative;overflow:hidden;box-shadow:0 20px 45px #173c3614}
+.hero-card:before{content:'';position:absolute;top:-75px;left:-75px;width:220px;height:220px;border:1px solid #ffffff20;border-radius:50%;pointer-events:none}
+.hero-card .caption{font-size:12px;color:#c4dbcf;letter-spacing:.4px}
+.hero-card h2{font-size:23px;margin:10px 0 23px}
+.flow{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.flow li{display:flex;align-items:flex-start;gap:13px;padding:15px;background:#ffffff0b;border:1px solid #ffffff22;border-radius:14px}
+.flow .num{display:grid;place-items:center;width:30px;height:30px;flex-shrink:0;background:var(--gold);border-radius:50%;color:var(--green);font-size:13px;font-weight:700}
+.flow strong{display:block;font-size:15px}
+.flow p{font-size:13px;line-height:1.8;color:#d4e2dc;margin:3px 0 0}
+.hero-card .footnote{font-size:12px;color:#d4e2dc;margin:20px 0 0}
+.trust-strip{display:grid;grid-template-columns:1fr;gap:12px;padding:20px 0 30px;border-bottom:1px solid var(--line);color:var(--muted);font-size:13px}
+.trust-strip span{display:flex;align-items:center;gap:9px}
+.trust-strip b{color:#2d7460}
+section{padding:45px 0}
+.kicker{font-size:12px;color:#2d7460;font-weight:700;margin-bottom:8px}
+h2{font-size:clamp(25px,4vw,35px);line-height:1.4;margin-bottom:14px}
+h3{font-size:18px;line-height:1.5;margin-bottom:10px}
+.section-intro{color:var(--muted);max-width:740px;margin-bottom:25px}
+.problem-grid,.feature-grid,.tier-grid{display:grid;gap:16px}
+.card{padding:24px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+.card p{color:var(--muted);font-size:14px;margin-bottom:0}
+.icon{width:43px;height:43px;display:grid;place-items:center;background:#eef4ef;border-radius:13px;font-size:21px;margin-bottom:18px}
+.solution-wrap{padding:30px 24px;background:#eaf1e9;border-radius:var(--radius)}
+.solution-copy{color:var(--muted)}
+.steps{counter-reset:step;list-style:none;padding:0;margin:26px 0 0;display:grid;gap:18px}
+.steps li{counter-increment:step;position:relative;padding-right:48px}
+.steps li:before{content:counter(step);position:absolute;right:0;top:2px;display:grid;place-items:center;width:32px;height:32px;border:1px solid #abc4b6;border-radius:10px;font-weight:700;color:var(--green)}
+.steps strong{display:block;font-size:15px}
+.steps span{display:block;font-size:13px;color:var(--muted)}
+.boundary{margin:25px 0 0;padding:16px 18px;background:#ffffffa6;border-radius:12px;color:var(--muted);font-size:13px}
+.audience{margin-top:20px;border-right:3px solid #aec7b7;padding:4px 16px;color:var(--muted);font-size:14px}
+.tier-grid{align-items:stretch}
+.tier{display:flex;flex-direction:column;position:relative;padding:25px;background:var(--white);border:1px solid var(--line);border-radius:var(--radius)}
+.tier.featured{border:2px solid #2d7460;background:#f4f9f4}
+.tier-label{font-size:12px;color:#2d7460;font-weight:700;margin-bottom:13px}
+.tier h3{font-size:23px;margin-bottom:8px;overflow-wrap:anywhere}
+.tier .fit{font-size:14px;color:var(--muted);margin-bottom:20px}
+.price{padding:15px 0 19px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:18px}
+.price strong{display:block;font-size:35px;line-height:1.4;overflow-wrap:anywhere}
+.price .currency{font-size:12px;color:var(--muted)}
+.price small{display:block;color:var(--muted);font-size:12px;margin-top:6px;overflow-wrap:anywhere}
+.tier ul{list-style:none;padding:0;margin:0 0 24px;font-size:14px}
+.tier li{position:relative;padding-right:20px;margin-bottom:12px}
+.tier li:before{content:'✓';position:absolute;right:0;color:#2d7460;font-weight:700}
+.tier-end{margin-top:auto;border-top:1px solid var(--line);padding-top:15px;font-size:12px;color:var(--muted)}
+.packages-note{font-size:13px;color:var(--muted);margin-top:19px}
+.payment-guide{padding:20px 23px;margin-top:20px;background:var(--green);border-radius:16px;color:var(--white)}
+.payment-guide p{font-size:13px;color:#d3e3d9;margin:6px 0 0}
+.faq-list{border-top:1px solid var(--line)}
+details{border-bottom:1px solid var(--line);padding:0 2px}
+summary{cursor:pointer;padding:21px 0;font-size:15px;font-weight:700;line-height:1.7}
+summary::marker{color:#2d7460}
+details p{font-size:14px;color:var(--muted);padding:0 16px 8px 0;max-width:900px}
+.contact-box{display:grid;gap:16px;padding:28px;border:1px solid var(--line);border-radius:var(--radius);background:var(--white)}
+.contact-box h2{font-size:25px;margin-bottom:8px}
+.contact-box p{color:var(--muted);font-size:14px;margin-bottom:0}
+.contact-link{display:inline-block;font-weight:700;font-size:15px;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--line);padding:25px 0 32px}
+.footer-note{font-size:12px;color:var(--muted);margin-bottom:12px}
+.next-step{font-size:14px;font-weight:700;margin-bottom:0}
+@media(min-width:700px){.trust-strip{grid-template-columns:repeat(3,1fr)}.problem-grid{grid-template-columns:repeat(3,1fr)}.feature-grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.contact-box{grid-template-columns:1fr auto;align-items:center}}
+@media(min-width:960px){.hero{padding:75px 0 45px}.hero-grid{grid-template-columns:1.2fr 1fr;gap:55px}.tier-grid{grid-template-columns:repeat(3,1fr)}section{padding:57px 0}.solution-wrap{padding:40px}.header-note{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){summary{transition:color .15s}summary:hover{color:#2d7460}}
+@media print{body{background:white}.hero-card,.payment-guide{background:#eef3ef;color:#172f2b}.hero-card p,.hero-card .caption,.hero-card .footnote,.payment-guide p{color:#52645e}.tier,.card{break-inside:avoid}section{padding:20px 0}}
+</style>
+</head>
+<body>
+<header>
+<div class="container header-inner">
+<div class="brand"><span class="brand-icon" aria-hidden="true">✦</span><span>بوصلة الإصلاح</span></div>
+<span class="header-note">قوالب عربية · قرار تشغيلي أوضح</span>
+</div>
+</header>
+<main class="container">
+<section class="hero" aria-labelledby="hero-title">
+<div class="hero-grid">
+<div>
+<span class="eyebrow">لأصحاب المتاجر الإلكترونية الصغيرة</span>
+<h1 id="hero-title">لا تكتفِ بالرد على الشكاوى.<br><span>حوّلها إلى أولويات إصلاح واضحة.</span></h1>
+<p class="lead">اعرف ما الذي يتكرر، وما الذي يستحق المعالجة أولًا، وكيف تختبر تغييرًا صغيرًا خلال أسبوعين — بقوالب عربية جاهزة تستخدمها بنفسك، دون وعود بنتائج مضمونة.</p>
+<div class="purchase-note"><strong>اختر باقتك ثم ادفع عبر الأزرار في الأسفل</strong><small>البيع مفتوح الآن والملف جاهز. كل باقة مستقلة ولا تتطلب شراء باقة أخرى.</small></div>
+</div>
+<aside class="hero-card" aria-label="منهج بوصلة الإصلاح">
+<span class="caption">من الشكوى إلى اختبار قابل للمتابعة</span>
+<h2>مسار واضح بدل قرارات متفرقة</h2>
+<ol class="flow">
+<li><span class="num" aria-hidden="true">١</span><div><strong>نظّم ما حدث</strong><p>صنّف الحالات، راجع التكرار، وسجّل الأدلة بعد تنقيح البيانات الشخصية.</p></div></li>
+<li><span class="num" aria-hidden="true">٢</span><div><strong>حدّد ما يستحق البدء</strong><p>وازن تكرار الشكوى بشدة أثرها وقابلية معالجتها.</p></div></li>
+<li><span class="num" aria-hidden="true">٣</span><div><strong>اختبر تغييرًا صغيرًا</strong><p>حدّد مسؤولًا ومقياسًا، ثم راجع ما تعلّمته خلال أسبوعين.</p></div></li>
+</ol>
+<p class="footnote">أسبوعان مدة اختبار أولية، وليسا ضمانًا لكفاية البيانات أو تحسّن النتائج.</p>
+</aside>
+</div>
+</section>
+<div class="trust-strip" aria-label="خصائص أساسية">
+<span><b aria-hidden="true">✓</b> لا برمجة ولا ربط بحسابات متجرك</span>
+<span><b aria-hidden="true">✓</b> لا حاجة لإرسال بيانات العملاء</span>
+<span><b aria-hidden="true">✓</b> قوالب وأمثلة ثابتة للاستخدام الذاتي</span>
+</div>
+<section aria-labelledby="problem-title">
+<p class="kicker">المشكلة</p>
+<h2 id="problem-title">الرد ينهي المحادثة… لكنه لا يصلح السبب بالضرورة.</h2>
+<p class="section-intro">حين تتوزع الشكاوى بين القنوات، قد يصعب التمييز بين حادثة منفردة ونمط متكرر. والبدء بالتغيير قبل تنظيم الأدلة قد يستهلك وقت فريقك دون تعلّم واضح.</p>
+<div class="problem-grid">
+<article class="card"><div class="icon" aria-hidden="true">↔</div><h3>تكرار يربك الصورة</h3><p>قد تُسجَّل الحالة نفسها أكثر من مرة، فتبدو المشكلة أكبر من حجمها الفعلي.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">◎</div><h3>أسباب تبدو مؤكدة</h3><p>تفسير محتمل يتحول إلى حقيقة في النقاش، رغم غياب الدليل الكافي عليه.</p></article>
+<article class="card"><div class="icon" aria-hidden="true">↗</div><h3>إصلاح بلا متابعة</h3><p>يتغير إجراء، لكن لا يُحدَّد مسؤول أو خط أساس أو موعد لمراجعة ما حدث.</p></article>
+</div>
+</section>
+<section aria-labelledby="solution-title">
+<div class="solution-wrap">
+<p class="kicker">الحل</p>
+<h2 id="solution-title">بوصلة تنظّم المراجعة، لا تفكّر بدلًا عن فريقك.</h2>
+<p class="solution-copy">حزمة قوالب عربية تساعدك على الانتقال من نصوص الشكاوى إلى قرارات تشغيل موثّقة: ما الدليل؟ ما السبب المحتمل؟ وما التغيير الصغير الذي يستحق الاختبار؟</p>
+<ol class="steps">
+<li><strong>جهّز نسخة آمنة</strong><span>احذف الأسماء وأرقام التواصل والطلبات وأي تفاصيل قد تكشف الهوية.</span></li>
+<li><strong>صنّف وسجّل الأدلة</strong><span>رتّب الحالات، وميّز الوقائع المرصودة عن فرضيات السبب.</span></li>
+<li><strong>اختر أولويات محدودة</strong><span>حدّد الإجراء والمسؤول ومقياس المتابعة قبل بدء التنفيذ.</span></li>
+<li><strong>اختبر ثم راجع</strong><span>جرّب التغيير خلال أسبوعين، وسجّل ما تعلّمته حتى لو كانت النتيجة غير حاسمة.</span></li>
+</ol>
+<p class="boundary"><strong>حدود المنتج بوضوح:</strong> منتج رقمي ثابت تعبئه بنفسك، وليس خدمة تحليل لبيانات متجرك، ولا تقريرًا مخصصًا، ولا روبوت محادثة. أنت وفريقك تنفّذون المراجعة والإصلاحات.</p>
+</div>
+<p class="audience">مصمّم للمتاجر الصغيرة في السعودية والإمارات والكويت وعُمان، وقابل للاستخدام في بقية الأسواق العربية. يناسب المتاجر التي تبيع منتجات غير منظّمة ولديها شخص يستطيع مراجعة الشكاوى وتعديل إجراءات التشغيل.</p>
+</section>
+<section aria-labelledby="features-title">
+<p class="kicker">مزايا المنتج</p>
+<h2 id="features-title">وضوح في الأدلة. انضباط في القرار.</h2>
+<p class="section-intro">الهدف ليس إنتاج تقرير طويل، بل مساعدة فريقك على اختيار اختبار مفهوم يمكن متابعته.</p>
+<div class="feature-grid">
+<article class="card"><h3>الوقائع منفصلة عن الفرضيات</h3><p>وثّق ما حدث فعلًا، ثم اكتب تفسيرك بوصفه احتمالًا يحتاج إلى اختبار، لا حقيقة محسومة.</p></article>
+<article class="card"><h3>أولوية لا تعتمد على التكرار وحده</h3><p>وازن بين عدد الحالات وشدة الأثر وقابلية المعالجة؛ فالأكثر تكرارًا ليس دائمًا الأكثر ضررًا.</p></article>
+<article class="card"><h3>استخدام بسيط دون إعداد تقني</h3><p>ملف نصي عربي بصيغة Markdown يفتح بمحرر نصوص عادي، وجداول قابلة للنسخ إلى أداة الجداول المتاحة لديك.</p></article>
+<article class="card"><h3>أمثلة تشرح طريقة التفكير</h3><p>أمثلة تعليمية افتراضية توضّح الانتقال من الشكوى إلى الإجراء. ليست شهادات عملاء أو نتائج مثبتة للمنتج.</p></article>
+</div>
+</section>
+<section aria-labelledby="tiers-title">
+<p class="kicker">الباقات</p>
+<h2 id="tiers-title">اختر عمق المراجعة الذي تحتاجه الآن.</h2>
+<p class="section-intro">كل باقة مكتملة بذاتها. اختر تجربة محدودة، أو تنظيمًا أوسع، أو دورة متابعة تشمل مراجعة الاختبار.</p>
+<div class="tier-grid">
+<article class="tier">
+<div class="tier-label">للتجربة على نطاق صغير</div>
+<h3>اختبار مصغر</h3>
+<p class="fit">لمن يريد تطبيق المنهج على عينة من 20 شكوى قبل تخصيص وقت لمراجعة أوسع.</p>
+<div class="price"><strong><bdi dir="ltr">$75</bdi></strong><span class="currency">بالدولار الأمريكي</span><small>المعادل التقريبي بالريال القطري: <bdi>≈ ٢٧٣ ر.ق تقريباً</bdi></small></div>
+<ul>
+<li>قائمة لتنقيح البيانات وجدول لتسجيل الشكاوى وتصنيفها.</li>
+<li>قالب لاختيار 3 أولويات مع فصل الدليل عن فرضية السبب.</li>
+<li>بطاقة اختبار تشغيلي لمدة أسبوعين.</li>
+<li>مثال افتراضي مكتمل يشرح التطبيق.</li>
+</ul>
+<div class="tier-end">حجم العينة إرشادي، وليس قيدًا تقنيًا على الملف.</div>
+</article>
+<article class="tier featured">
+<div class="tier-label">لتنظيم عينة أوسع وبناء خطة داخلية</div>
+<h3>خريطة الإصلاح</h3>
+<p class="fit">لمن يحتاج إلى تنظيم وتحليل عينة تصل إلى 100 شكوى يدويًا وربط الأنماط بقرارات واضحة.</p>
+<div class="price"><strong><bdi dir="ltr">$150</bdi></strong><span class="currency">بالدولار الأمريكي</span><small>المعادل التقريبي بالريال القطري: <bdi>≈ ٥٤٦ ر.ق تقريباً</bdi></small></div>
+<ul>
+<li>قواعد للفرز والتكرار والوسوم المتعددة والمعلومات الناقصة.</li>
+<li>جدول لتلخيص الأنماط ومصفوفة لترتيب الأولويات.</li>
+<li>قالب 5 بطاقات إصلاح تربط الأدلة بالإجراءات ومقاييس الاختبار.</li>
+<li>ملخص تنفيذي وسجل قرارات ومثال افتراضي مكتمل.</li>
+</ul>
+<div class="tier-end">تُجري المراجعة بنفسك؛ لا تشمل الباقة تحليل بياناتك نيابةً عنك.</div>
+</article>
+<article class="tier">
+<div class="tier-label">لمتابعة التنفيذ ومراجعة ما تعلّمته</div>
+<h3>دورة التحسين</h3>
+<p class="fit">لمن يحتاج إلى تنظيم العينة وترتيب الأولويات، مع قوالب متابعة دورة اختبار كاملة.</p>
+<div class="price"><strong><bdi dir="ltr">$225</bdi></strong><span class="currency">بالدولار الأمريكي</span><small>المعادل التقريبي بالريال القطري: <bdi>≈ ٨١٩ ر.ق تقريباً</bdi></small></div>
+<ul>
+<li>قوالب فرز عينة تصل إلى 100 شكوى وتلخيصها، مع 5 بطاقات إصلاح.</li>
+<li>ملخص تنفيذي وسجل قرارات وخطة متابعة لمدة 14 يومًا.</li>
+<li>جدول مقارنة قبل التغيير وبعده، وقالب اجتماع مراجعة داخلي.</li>
+<li>قائمة لجودة الاستنتاجات ومثال يتناول نتيجة غير حاسمة.</li>
+</ul>
+<div class="tier-end">ينفّذ فريق متجرك المراجعة؛ لا تتضمن الباقة جلسة مع البائع.</div>
+</article>
+</div>
+<p class="packages-note">الشراء للاستخدام الداخلي لمتجر واحد ومشاركة القوالب مع فريقه، وليس لإعادة البيع أو النشر أو التوزيع على متاجر أخرى. المعادل بالريال توضيحي؛ قد يختلف تحويل العملة لدى جهة الدفع.</p>
+<div class="payment-guide"><strong>اختر باقتك ثم ادفع عبر الأزرار في الأسفل</strong><p>لا تحتاج إلى شراء الباقات بالتتابع؛ اختر الباقة التي تتناسب مع العمل الذي يستطيع فريقك تنفيذه الآن.</p></div>
+</section>
+<section aria-labelledby="faq-title">
+<p class="kicker">الأسئلة الشائعة</p>
+<h2 id="faq-title">قبل أن تختار</h2>
+<div class="faq-list">
+<details><summary>هل سأحصل على تحليل جاهز لشكاوى متجري؟</summary><p>لا. تشتري قوالب وتعليمات وأمثلة ثابتة تستخدمها بنفسك. لا يشمل المنتج استلام شكاواك أو تحليلها أو كتابة تقرير مخصص أو تنفيذ الإصلاحات. القيمة في تنظيم المراجعة وربط الأدلة بقرارات تشغيل واضحة.</p></details>
+<details><summary>ما الباقة الأنسب للبدء؟</summary><p>اختر «اختبار مصغر» لتجربة المنهج على 20 شكوى، أو «خريطة الإصلاح» لتنظيم عينة أوسع وبناء ملخص وخطة داخلية، أو «دورة التحسين» إذا كنت تحتاج أيضًا إلى قوالب متابعة الاختبار ومراجعة نتائجه. كل باقة مستقلة، ولا يلزم شراء باقة أخرى قبلها.</p></details>
+<details><summary>هل أحتاج إلى برمجة أو اشتراك جديد؟</summary><p>لا. القوالب داخل ملف Markdown عربي يفتح بمحرر نصوص عادي، ويمكن نسخ جداوله إلى أداة الجداول المتاحة لديك. لا يحتاج إلى برمجة أو ربط بحسابات المتجر، ولا يتضمن صيغًا حسابية آلية أو لوحة بيانات أو تقريرًا ثنائي اللغة.</p></details>
+<details><summary>هل أرسل بيانات العملاء إلى البائع؟</summary><p>لا؛ لا يتطلب المنتج إرسال الشكاوى أو منح الوصول إلى حساباتك. استخدم نسخة منقّحة تحذف منها المعرّفات المباشرة والتفاصيل التي قد تكشف الهوية بصورة غير مباشرة. احتفظ بالملفات داخل بيئة يصرّح متجرك باستخدامها، وراجع صلاحيات الوصول وسياسات الخصوصية المعمول بها لديك.</p></details>
+<details><summary>كيف أتجنب الاستنتاجات المضللة؟</summary><p>سجّل عدد الحالات الفريدة بعد مراجعة التكرار، واذكر المقام المستخدم لكل نسبة. إذا حملت الحالة أكثر من وسم فقد يتجاوز مجموع نسب الفئات 100%، ويجب توضيح ذلك. افصل الوقائع عن فرضيات السبب، ووازن التكرار بشدة الأثر. الشكاوى لا تمثل جميع العملاء، وأسبوعان مدة اختبار أولية لا ضمان لكفاية البيانات. وتزامن التغيير مع تحسن ما لا يثبت وحده أن التغيير هو السبب.</p></details>
+<details><summary>هل يضمن المنتج خفض الشكاوى أو زيادة المبيعات؟</summary><p>لا. المنتج جديد، ولا نقدّم شهادات عملاء أو نتائج مثبتة له. فائدته المقصودة تنظيم العمل ومساعدة فريقك على اختيار اختبارات أوضح. النتائج تعتمد على جودة البيانات وصحة الفرضيات وقدرتك على التنفيذ، وقد تبقى غير حاسمة. الحالات الحساسة والقرارات المؤثرة في حقوق العملاء تحتاج إلى مراجعة بشرية، والمنتج ليس نصيحة مالية أو طبية أو قانونية.</p></details>
+<details><summary>هل يمكن مشاركة القوالب مع فريقي؟</summary><p>نعم، يمكنك تعديل القوالب واستخدامها داخليًا لمتجر واحد ومشاركتها مع فريقه. لا يشمل الشراء إعادة بيع الملفات أو نشرها أو توزيعها على متاجر أخرى.</p></details>
+</div>
+</section>
+<section aria-labelledby="contact-title">
+<div class="contact-box">
+<div><h2 id="contact-title">للتواصل</h2><p>لديك سؤال عن ملاءمة القوالب لمتجرك؟ اكتب سؤالك دون إرفاق شكاوى أو بيانات عملاء.</p></div>
+<a class="contact-link" href="mailto:qff.investment@gmail.com"><bdi dir="ltr">qff.investment@gmail.com</bdi></a>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">
+<p class="footer-note">بوصلة الإصلاح — تنظيم أفضل للمراجعة، لا وعد بنتيجة مضمونة.</p>
+<p class="next-step">⚡ خطوتك الرابحة التالية: اختر اليوم الباقة المناسبة لحجم المراجعة التي يستطيع فريقك تنفيذها.</p>
+</div>
+</footer>
+<!-- mared:legal:start --><section dir="rtl" lang="ar" style="max-width:760px;margin:32px auto;padding:20px 16px;border-top:1px solid rgba(0,0,0,.12);font-family:system-ui,sans-serif;line-height:1.8">
+<h2 style="font-size:20px">ما ستحصل عليه</h2><p>بوصلة الإصلاح — حزمة قوالب عربية جاهزة للاستخدام، لأصحاب المتاجر الإلكترونية الصغيرة في السعودية والإمارات والكويت وعُمان، ثم بقية الأسواق العربية. تساعدك على تنظيم الشكاوى، وفصل الوقائع عن الأسباب المحتملة، وبناء خطة إصلاح قابلة للمتابعة بدل الاكتفاء بالردود.
+هذا منتج رقمي ثابت تعبئه بنفسك، وليس خدمة تحليل لبيانات متجرك، ولا تقريرًا مخصصًا، ولا روبوت محادثة. يناسب المتاجر التي تبيع منتجات غير منظّمة ولديها شخص يستطيع مراجعة الشكاوى وتعديل إجراءات التشغيل.
+طريقة الاستخدام: 1. جهّز نسخة من الشكاوى بعد إزالة البيانات الشخصية. 2. صنّف الحالات وسجّل الأدلة باستخدام القوالب. 3. اختر أولويات محدودة وحدّد المسؤول ومقياس المتابعة. 4. اختبر التغيير لمدة أسبوعين وراجع ما تعلّمته.
+كل باقة مستقلة.</p>
+<h3>الأسعار النهائية والباقات</h3><ul><li style="margin:8px 0"><b>اختبار مصغر</b>: <b>$75</b> <small style="opacity:.75">(≈ ٢٧٣ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/75USD" target="_blank" rel="noopener" data-mared-buy="75" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف مستقل لتجربة المنهج على عينة من 20 شكوى قبل تخصيص وقت لتحليل أوسع؛ حجم العينة إرشادي وليس قيدًا تقنيًا.، قائمة تحقق لإزالة الأسماء والهواتف والعناوين والبريد وأرقام الطلبات وأي تفاصيل قد تكشف الهوية.، جدول تسجيل الشكاوى: رمز داخلي جديد، نص منقّح، قناة الشكوى، الفترة، التصنيف، وهل الحالة مكررة.، دليل تصنيف مبسط يشمل الوصف، والتجهيز، والتغليف، والشحن، وجودة المنتج، والإرجاع، مع فئة للحالات غير الواضحة.، قالب لاختيار 3 أولويات وفق التكرار وشدة الأثر وقابلية المعالجة، مع فصل الدليل عن فرضية السبب.، بطاقة اختبار تشغيلي لمدة أسبوعين: تغيير واحد، مسؤول يحدده المتجر، خط أساس، مقياس متابعة، وموعد مراجعة.، مثال افتراضي مكتمل يشرح الانتقال من الشكوى إلى إجراء قابل للاختبار.</span></li><li style="margin:8px 0"><b>خريطة الإصلاح</b>: <b>$150</b> <small style="opacity:.75">(≈ ٥٤٦ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/150USD" target="_blank" rel="noopener" data-mared-buy="150" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف مستقل لتنظيم وتحليل عينة تصل إلى 100 شكوى يدويًا، مع تعليمات الاستخدام وقائمة تنقيح البيانات الشخصية.، جدول استقبال وفرز الشكاوى، وقواعد توحيد التصنيفات، والتعامل مع تكرار الحالة والوسوم المتعددة والمعلومات الناقصة.، جدول تلخيص الأنماط: عدد الحالات الفريدة، وعدد الحالات الداعمة لكل فئة، والمقام المستخدم عند حساب النسب.، مصفوفة ترتيب أولويات تراعي التكرار وشدة الأثر وقوة الدليل والجهد المطلوب، دون مساواة الأكثر تكرارًا بالأكثر ضررًا.، قالب 5 بطاقات إصلاح؛ كل بطاقة تضم اقتباسًا منزوع الهوية، ووقائع مرصودة، وسببًا محتملًا موسومًا كفرضية، وإجراءً صغيرًا، ومسؤولًا، ومقياس اختبار أسبوعين.، قالب ملخص تنفيذي من صفحة واحدة، وسجل قرارات يوضح ما سيُعالج الآن وما سيؤجَّل ولماذا.، مثال افتراضي مكتمل لتحليل عينة شكاوى، مع نموذج ملخص وخطة إصلاح؛ لا يشمل تحليل بيانات المشتري.</span></li><li style="margin:8px 0"><b>دورة التحسين</b>: <b>$225</b> <small style="opacity:.75">(≈ ٨١٩ ر.ق تقريباً)</small> — <a href="https://paypal.me/MMS71017/225USD" target="_blank" rel="noopener" data-mared-buy="225" style="font-weight:700">اشترِ هذه الباقة</a><br><span style="font-size:13px">تشمل: ملف مستقل يشمل تعليمات الاستخدام، وقائمة تنقيح البيانات، وجدول فرز عينة تصل إلى 100 شكوى، وقواعد التصنيف والتكرار والوسوم المتعددة.، جدول تلخيص الأنماط والأعداد والنسب، ومصفوفة ترتيب الأولويات، و5 بطاقات إصلاح تربط الدليل بالفرضية والإجراء والمسؤول ومقياس المتابعة.، قالب ملخص تنفيذي من صفحة واحدة وسجل قرارات التشغيل.، خطة متابعة لمدة 14 يومًا تتضمن توثيق خط الأساس، وبدء التغيير، وفحص الالتزام بالتنفيذ، ثم مراجعة النتائج.، جدول مقارنة قبل التغيير وبعده: أعداد الشكاوى، وحجم الطلبات عند توفره، والفترة، والتغيرات الأخرى التي قد تؤثر في المقارنة.، قالب اجتماع مراجعة داخلي وقاعدة قرار: الاستمرار، أو التعديل، أو الإيقاف، أو جمع بيانات إضافية عندما لا تكفي العينة.، قائمة تحقق لجودة الاستنتاجات تمنع اعتبار التزامن دليلًا على السببية أو تعميم الشكاوى على جميع العملاء.، مثال افتراضي مكتمل لدورة تحسين، بما فيها نتيجة غير حاسمة وكيفية التعامل معها؛ المراجعة ينفذها فريق المتجر وليست جلسة مع البائع.</span></li></ul><p style="font-size:13px">السعر النهائي بالدولار الأمريكي ويُدفع عبر PayPal بلا رسوم إضافية من البائع. المبلغ بالريال تقريبي للإيضاح فقط، وقد يطبّق PayPal أو بنكك رسوم تحويل عملة.</p>
+<h3>طريقة التسليم</h3><p>بعد تأكيد الدفع عبر PayPal يصلك المنتج (ملف رقمي) على بريدك المسجّل في PayPal خلال ٢٤ ساعة كحد أقصى.</p><p dir="ltr" lang="en" style="font-size:13px">Digital file delivered to your PayPal email within 24 hours of payment confirmation.</p>
+<h3>سياسة الاسترداد</h3><p>يمكنك طلب استرداد كامل سعر الباقة خلال 7 أيام تقويمية من الشراء إذا لم تناسبك، حتى بعد تنزيل الملف، دون اشتراط إثبات تحقيق نتائج. أرسل طلبك عبر وسيلة التواصل المثبتة في إيصال الشراء مع رقم المعاملة فقط، ولا ترسل بيانات عملائك. تُراجع الطلبات ويُرد عليها خلال 3 أيام عمل، ويُعاد المبلغ عبر وسيلة الدفع الأصلية؛ وقد تختلف مدة ظهوره بحسب PayPal أو البنك. بعد هذه المدة، إذا كان الملف تالفًا أو ناقصًا أو مختلفًا جوهريًا عن الوصف ولم تُعالج المشكلة، يُرد سعر الشراء. لا تخصم رسوم معالجة من مبلغ الاسترداد لدى البائع؛ وقد تختلف فروق تحويل العملة لدى جهة الدفع. لا تنتقص هذه السياسة من أي حقوق إلزامية يمنحها القانون للمشتري. مهلة الأيام السبعة لا تُسقط حقوقك القانونية عند وجود عيب أو عدم مطابقة، ولا نفرض الاستبدال بدل الاسترداد متى كان الاسترداد حقًا لك، وإذا منحك قانون بلدك حقوقًا أوسع (مثل حق العدول) فهي محفوظة.</p>
+<h3>البائع والتواصل</h3><p>البائع: سمارت وورك — سجل تجاري قطري رقم 257327 — العنوان: قطر — للتواصل: <a href="mailto:qff.investment@gmail.com">qff.investment@gmail.com</a></p>
+<p><a href="terms.html">شروط البيع</a> · <a href="privacy.html">سياسة الخصوصية</a></p>
+</section><!-- mared:legal:end --><!-- mared:track:start --><script>(function(){var E="https://project--f828acae-b1b1-4da9-85f0-b801f1be3701-dev.lovable.app/api/public/track",P="1aa2504d-bf30-434e-86f2-2672951414a3";function s(k,t){try{var d=JSON.stringify({p:P,k:k,t:t||""});if(navigator.sendBeacon){navigator.sendBeacon(E,new Blob([d],{type:"text/plain"}));}else{fetch(E,{method:"POST",body:d,mode:"no-cors",keepalive:true});}}catch(e){}}s("view");document.addEventListener("click",function(e){var a=e.target&&e.target.closest&&e.target.closest("a");if(!a)return;var h=a.getAttribute("href")||"";if(/paypal\./i.test(h)){var m=h.match(/\/(\d+(?:\.\d+)?)USD/i);s("paypal_click",m?m[1]:"other");}},true);})();</script><!-- mared:track:end --><!-- mared:payouts:start --><section dir="rtl" style="text-align:center;padding:32px 16px;margin-top:32px;border-top:1px solid rgba(0,0,0,.08)"><p style="margin:0 0 12px;font-family:system-ui,sans-serif;font-weight:700">ادعم / اشترِ الآن</p><a href="https://paypal.me/MMS71017" target="_blank" rel="noopener" data-mared-payout="paypal" style="display:inline-block;margin:6px;padding:12px 22px;border-radius:12px;background:#e8b44a;color:#1a1408;font-weight:700;text-decoration:none;font-family:system-ui,sans-serif">ادفع عبر PayPal</a></section><!-- mared:payouts:end --></body>
+</html>
