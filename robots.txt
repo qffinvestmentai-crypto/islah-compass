@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qffinvestmentai-crypto.github.io/islah-compass/sitemap.xml
